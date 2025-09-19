@@ -1,0 +1,281 @@
+/* Users Page Styles (Dashboard Dark Theme) */
+
+.users-container {
+  padding: 0;
+  background: #161616;
+}
+
+/* Header */
+.users-header {
+  margin-bottom: 2rem;
+}
+
+.users-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.users-add-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #f47621; /* Light orange */
+  color: #ffffff;
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.users-add-button:hover {
+  background: #e06916;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.users-add-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Content */
+.users-content {
+  background: #525353;
+  border-radius: 0.75rem;
+  border: 1px solid #6b6b6b;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+/* Tabs */
+.users-tabs {
+  display: flex;
+  border-bottom: 1px solid #6b6b6b;
+  padding: 0 1.5rem;
+}
+
+.users-tab {
+  padding: 1rem 1.5rem;
+  background: none;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  color: #7a7a7a;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.users-tab-active {
+  color: #ff6f03;
+  border-bottom: 2px solid #ff6f03;
+  background: rgba(255, 111, 3, 0.1);
+}
+
+.users-tab-inactive:hover {
+  color: #ffffff;
+  background-color: #2a2a2a;
+}
+
+/* Search */
+.users-search-container {
+  padding: 1.5rem;
+  border-bottom: 1px solid #6b6b6b;
+}
+
+.users-search-wrapper {
+  position: relative;
+  max-width: 400px;
+}
+
+.users-search-icon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1rem;
+  height: 1rem;
+  color: #7a7a7a;
+}
+
+.users-search-input {
+  width: 100%;
+  padding: 0.75rem 0.75rem 0.75rem 2.5rem;
+  border: 1px solid #6b6b6b;
+  border-radius: 0.75rem;
+  background: #1f1f1f;
+  color: #ffffff;
+  font-size: 0.875rem;
+}
+
+.users-search-input::placeholder {
+  color: #7a7a7a;
+}
+
+.users-search-input:focus {
+  outline: none;
+  border-color: #f47621;
+  box-shadow: 0 0 0 2px rgba(244, 118, 33, 0.3);
+}
+
+/* Table */
+.users-table-header {
+  background-color: #3a3a3a;
+}
+
+.users-table-header-cell {
+  padding: 1rem 1.5rem;
+  font-weight: 600;
+  color: #f47621;
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+.users-table-cell {
+  padding: 1rem 1.5rem;
+  font-size: 0.875rem;
+  color: #ffffff;
+}
+
+.users-table-row {
+  border-bottom: 1px solid #6b6b6b;
+}
+
+.users-table-row:hover {
+  background-color: #2a2a2a;
+}
+
+.users-id {
+  font-weight: 500;
+  color: #bbbbbb;
+}
+
+.users-name {
+  font-weight: 500;
+}
+
+.users-contact {
+  color: #cccccc;
+}
+
+/* Roles */
+.users-role {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.users-role.owner {
+  background-color: #1e40af33;
+  color: #93c5fd;
+}
+
+.users-role.contractor {
+  background-color: #92400e33;
+  color: #facc15;
+}
+
+/* KYC Status */
+.users-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.users-status.verified {
+  background: #065f4633;
+  color: #34d399;
+}
+
+.users-status.pending {
+  background: #92400e33;
+  color: #fbbf24;
+}
+
+/* Actions */
+.users-view-button {
+  color: #f47621;
+  background: none;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  transition: all 0.2s;
+}
+
+.users-view-button:hover {
+  background: rgba(244, 118, 33, 0.15);
+  text-decoration: underline;
+}
+
+/* Pagination */
+.users-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #6b6b6b;
+  background: #3a3a3a;
+}
+
+.users-pagination-info {
+  font-size: 0.875rem;
+  color: #aaaaaa;
+}
+
+.users-pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.users-pagination-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #6b6b6b;
+  background: #1f1f1f;
+  color: #ffffff;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.users-pagination-button:hover:not(:disabled) {
+  background: #2a2a2a;
+}
+
+.users-pagination-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.users-pagination-number {
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid #6b6b6b;
+  background: #1f1f1f;
+  color: #ffffff;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.users-pagination-number.active {
+  background: #ff6f03;
+  color: #ffffff;
+  border-color: #ff6f03;
+}
+
+.users-pagination-number:hover {
+  background-color: #2a2a2a;
+}

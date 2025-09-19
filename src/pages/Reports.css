@@ -1,0 +1,271 @@
+/* Reports Page Styles */
+
+.reports-container {
+  padding: 1.5rem;
+  background: hsl(var(--background));
+  min-height: 100vh;
+}
+
+/* Header */
+.reports-header {
+  margin-bottom: 2rem;
+}
+
+.reports-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.reports-title {
+  font-size: 1.875rem;
+  font-weight: 800;
+  color: hsl(var(--foreground));
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+/* Content */
+.reports-content {
+  background: hsl(var(--card));
+  border-radius: var(--radius);
+  border: 1px solid hsl(var(--border));
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Table */
+.reports-table-container {
+  overflow-x: auto;
+}
+
+.reports-table-wrapper {
+  min-width: 900px;
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reports-table-header {
+  background: hsl(var(--muted) / 0.3);
+}
+
+.reports-table-header-cell {
+  padding: 1rem 1.5rem;
+  text-align: left;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+  font-size: 0.875rem;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.025em;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.reports-table-row {
+  border-bottom: 1px solid hsl(var(--border));
+  transition: background-color 0.2s;
+}
+
+.reports-table-row:hover {
+  background: hsl(var(--muted) / 0.3);
+}
+
+.reports-table-cell {
+  padding: 1rem 1.5rem;
+  vertical-align: middle;
+  font-size: 0.875rem;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.reports-id {
+  font-weight: 500;
+  color: hsl(var(--muted-foreground));
+}
+
+.reports-submitter {
+  font-weight: 500;
+  color: hsl(var(--primary));
+}
+
+.reports-reported {
+  color: hsl(var(--foreground));
+}
+
+.reports-reason {
+  color: hsl(var(--foreground));
+  font-weight: 500;
+}
+
+.reports-date {
+  color: hsl(var(--muted-foreground));
+}
+
+.reports-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.reports-status.open {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.reports-status.resolved {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.reports-status.under-review {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.reports-view-button {
+  color: hsl(var(--primary));
+  background: none;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  transition: all 0.2s;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.reports-view-button:hover {
+  background: hsl(var(--primary) / 0.1);
+  text-decoration: underline;
+}
+
+/* Pagination */
+.reports-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid hsl(var(--border));
+  background: hsl(var(--muted) / 0.1);
+}
+
+.reports-pagination-info {
+  font-size: 0.875rem;
+  color: hsl(var(--muted-foreground));
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.reports-pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.reports-pagination-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.875rem;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.reports-pagination-button:hover:not(:disabled) {
+  background: hsl(var(--muted));
+  transform: translateY(-1px);
+}
+
+.reports-pagination-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.reports-pagination-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.reports-pagination-numbers {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.reports-pagination-number {
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.875rem;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reports-pagination-number:hover {
+  background: hsl(var(--muted));
+}
+
+.reports-pagination-number.active {
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  border-color: hsl(var(--primary));
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .reports-container {
+    padding: 1rem;
+  }
+
+  .reports-header-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .reports-table-header-cell,
+  .reports-table-cell {
+    padding: 0.75rem 1rem;
+  }
+
+  .reports-pagination {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: stretch;
+  }
+
+  .reports-pagination-controls {
+    justify-content: center;
+  }
+
+  .reports-pagination-numbers {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .reports-title {
+    font-size: 1.5rem;
+  }
+
+  .reports-table-header-cell,
+  .reports-table-cell {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8rem;
+  }
+}

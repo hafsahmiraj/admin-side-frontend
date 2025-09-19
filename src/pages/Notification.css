@@ -1,0 +1,33 @@
+@import url('./Dashboard.css'); /* inherits theme variables */
+
+.notifications-container {
+  padding: 1.5rem;
+}
+
+.notifications-card {
+  background-color: #525353;
+  border: 1px solid #6b6b6b;
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.notification-item {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #6b6b6b;
+}
+
+.notification-item:last-child {
+  border-bottom: none;
+}
+
+.notification-message {
+  color: #ffffff;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.notification-time {
+  color: #cccccc;
+  font-size: 0.875rem;
+}

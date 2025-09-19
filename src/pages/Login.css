@@ -1,0 +1,421 @@
+/* Login Page Specific Styles */
+
+/* Container Styles */
+.login-container {
+  min-height: 100vh;
+  background: hsl(var(--background));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 64rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-elegant);
+  border-radius: var(--radius);
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+}
+
+/* Main Layout */
+.login-layout {
+  display: flex;
+  min-height: 37.5rem; /* 600px */
+}
+
+/* Left Brand Section */
+.login-brand-section {
+  flex: 1;
+  background-color: #ff6f03;
+  background-image: linear-gradient(to bottom, #161616, #f47621 ,  #525353, #7a7a7a,#f47621  );
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.login-brand-content {
+  text-align: center;
+}
+
+/* Logo Container */
+.login-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 3rem auto;
+  padding: 1.5rem;
+  
+}
+
+.login-logo-icon {
+  width: 18rem;
+  height: 18rem;
+  object-fit: contain;
+  filter: brightness(1.1) contrast(1.1);
+  transition: transform 0.3s ease;
+  max-width: none;
+}
+
+.login-logo-icon:hover {
+  transform: scale(1.05);
+}
+
+/* Brand Title */
+.login-brand-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.login-brand-subtitle {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 21rem;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Right Form Section */
+.login-form-section {
+  flex: 1;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-form-container {
+  width: 100%;
+  max-width: 21rem;
+  margin: 0 auto;
+}
+
+/* Form Header */
+.login-form-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-form-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.025em;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.login-form-subtitle {
+  color: hsl(var(--muted-foreground));
+  font-size: 0.95rem;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Form Styles */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.login-form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.5rem;
+  display: block;
+  letter-spacing: 0.01em;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.login-form-input {
+  height: 3rem;
+  border-radius: var(--radius);
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+  padding: 0 1rem;
+  font-size: 0.9rem;
+  color: hsl(var(--foreground));
+  transition: var(--transition-smooth);
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.005em;
+}
+
+.login-form-input::placeholder {
+  color: hsl(var(--muted-foreground));
+}
+
+.login-form-input:focus {
+  outline: none;
+  border-color: hsl(var(--ring));
+  box-shadow: 0 0 0 2px hsl(var(--ring) / 0.2);
+}
+
+/* Password Field */
+.login-password-wrapper {
+  position: relative;
+}
+
+.login-password-input {
+  height: 3rem;
+  padding-right: 9.7rem;
+}
+
+.login-password-toggle {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: hsl(var(--muted-foreground));
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+  transition: var(--transition-smooth);
+}
+
+.login-password-toggle:hover {
+  color: hsl(var(--foreground));
+}
+
+.login-password-toggle svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* Login Button */
+.login-submit-button {
+  width: 100%;
+  height: 3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background: linear-gradient( #f47621  );
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+.login-submit-button:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-soft);
+}
+
+.login-submit-button:active {
+  transform: translateY(0);
+}
+
+/* Forgot Password Link */
+.login-forgot-password {
+  text-align: center;
+}
+
+.login-forgot-password-link {
+  background: none;
+  border: none;
+ color: hsl(var(--foreground));
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: none;
+  transition: var(--transition-smooth);
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.005em;
+  font-size: 0.9rem;
+}
+
+.login-forgot-password-link:hover {
+  color: hsl(var(--accent) / 0.8);
+}
+
+/* Footer */
+.login-footer {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.825rem;
+  color: hsl(var(--muted-foreground));
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .login-layout {
+    flex-direction: column;
+  }
+  
+  .login-brand-section {
+    padding: 2rem;
+  }
+  
+  .login-form-section {
+    padding: 2rem;
+  }
+  
+  .login-brand-title {
+    font-size: 2rem;
+  }
+  
+  .login-brand-subtitle {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .login-container {
+    padding: 0.5rem;
+  }
+  
+  .login-brand-section,
+  .login-form-section {
+    padding: 1.5rem;
+  }
+  
+  .login-logo {
+    width: 5rem;
+    height: 5rem;
+  }
+  
+  .login-logo-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+.login-forgot-password-link:hover {
+  color: #ff6f03;
+}
+
+/* Signup Section */
+.login-signup-section {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.login-signup-text {
+  color: hsl(var(--muted-foreground));
+  font-size: 0.875rem;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.login-signup-link {
+  background: none;
+  border: none;
+ 
+  color: hsl(var(--foreground));
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.2s;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.login-signup-link:hover {
+    color: #ff6f03;
+  text-decoration: underline;
+}
+/* === Improved Mobile Tweaks for Login Page === */
+@media (max-width: 768px) {
+  .login-card {
+    max-width: 100%;
+    border-radius: 0.75rem;
+  }
+
+  .login-brand-section {
+    flex: none;
+    height: auto;
+    padding: 2rem 1.25rem;
+    text-align: center;
+  }
+
+  .login-logo {
+    margin-bottom: 1.5rem;
+    padding: 0;
+  }
+
+  .login-logo-icon {
+    width: 6rem;
+    height: 6rem;
+  }
+
+  .login-form-section {
+    padding: 2rem 1.5rem;
+  }
+
+  .login-form-title {
+    font-size: 1.5rem;
+  }
+
+  .login-form-subtitle {
+    font-size: 0.875rem;
+  }
+
+  .login-form-container {
+    max-width: 100%;
+  }
+
+  .login-password-input {
+    padding-right: 3rem;
+  }
+
+  .login-password-toggle {
+    right: 0.5rem;
+  }
+
+  .login-submit-button {
+    font-size: 0.95rem;
+    height: 2.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-form-section,
+  .login-brand-section {
+    padding: 1.25rem;
+  }
+
+  .login-form-title {
+    font-size: 1.25rem;
+  }
+
+  .login-form-subtitle {
+    font-size: 0.8rem;
+  }
+
+  .login-logo-icon {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+
+  .login-submit-button {
+    font-size: 0.9rem;
+  }
+}
